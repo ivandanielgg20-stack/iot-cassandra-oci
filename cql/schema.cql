@@ -12,8 +12,7 @@ CREATE KEYSPACE IF NOT EXISTS iot_telemetria
 USE iot_telemetria;
 
 -- Catálogo de sensores (permite recorrer los sensores sin ALLOW FILTERING)
-CREATE TABLE IF NOT EXISTS sensores (
-  sensor_id  uuid PRIMARY KEY,
+CREATE TABLE IF NOT EXISTS iot_telemetria.sensores (  sensor_id  uuid PRIMARY KEY,
   nombre     text,
   ubicacion  text
 );
@@ -23,7 +22,7 @@ CREATE TABLE IF NOT EXISTS sensores (
 --                                 reparten de forma equilibrada en el anillo
 --   Clustering Key: fecha DESC -> dentro de la partición, la lectura más
 --                                 reciente queda primero
-CREATE TABLE IF NOT EXISTS lecturas_sensor (
+CREATE TABLE IF NOT EXISTS iot_telemetria.lecturas_sensor (
   sensor_id    uuid,
   fecha        timestamp,
   ubicacion    text,
