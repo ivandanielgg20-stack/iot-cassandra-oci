@@ -1,0 +1,17 @@
+{
+  "name": "iot-cassandra-oci",
+  "version": "1.0.0",
+  "description": "Ingesta IoT y dashboard de estadísticas con Apache Cassandra en OCI",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "author": "Iván Daniel García García",
+  "license": "MIT",
+  "dependencies": {
+    "cassandra-driver": "^4.7.2",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0"
+  }
+}
